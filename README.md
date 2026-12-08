@@ -30,6 +30,15 @@ Focused on evidence-first root-cause investigation across traces, failures, and 
 
 - [llvm-project](https://github.com/swiftlang/llvm-project) - Migrated Sema call sites to use `Type::isSinglePointerType()` instead of reading the ptrattr directly off `PointerType`, consolidating pointer-singleness checks under BoundsSafety — [PR #13846](https://github.com/swiftlang/llvm-project/pull/13846)
 - [swift-build](https://github.com/swiftlang/swift-build) - Fixed a **Build Server Protocol (BSP)** issue — corrected transposed `indexStorePath` / `indexDatabasePath` values in the `build/initialize` response, improving BSP client compatibility — [PR #1576](https://github.com/swiftlang/swift-build/pull/1576)
+
+<div align="center">
+
+[![Meshery](https://img.shields.io/badge/Meshery-00B39F?style=for-the-badge&logo=meshery&logoColor=white)](https://github.com/meshery/meshery)
+[![Merged PR](https://img.shields.io/badge/Merged%20PR-8957e5?style=for-the-badge&logo=git&logoColor=white)](https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AAnupamKumar-1)
+
+</div>
+
+- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields (e.g. `team-$(#ref.env)-apps` resolved to `prod` instead of `team-prod-apps`); fields now use single-pass substitution and unresolved references return field-specific errors — [PR #25246](https://github.com/meshery/meshery/pull/25246)
 </td>
 <td width="50%" valign="top">
 
