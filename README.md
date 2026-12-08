@@ -38,7 +38,7 @@ Focused on evidence-first root-cause investigation across traces, failures, and 
 
 </div>
 
-- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields (e.g. `team-$(#ref.env)-apps` resolved to `prod` instead of `team-prod-apps`); fields now use single-pass substitution and unresolved references return field-specific errors — [PR #25246](https://github.com/meshery/meshery/pull/25246)
+- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields — [PR #25246](https://github.com/meshery/meshery/pull/25246)
 </td>
 <td width="50%" valign="top">
 
