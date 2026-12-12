@@ -38,7 +38,8 @@ Focused on evidence-first root-cause investigation across traces, failures, and 
 
 </div>
 
-- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields — [PR #25246](https://github.com/meshery/meshery/pull/25246) and released in v1.0.87
+- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields — [PR #25246](https://github.com/meshery/meshery/pull/25246) and released in [v1.0.87](https://github.com/meshery/meshery/releases/tag/v1.0.87)
+- Fixed relationship evaluation coalescing to key by request body, survive leader cancellation, and cap concurrent runs at 8 — [PR #25435](https://github.com/meshery/meshery/pull/25435)
 </td>
 <td width="50%" valign="top">
 
