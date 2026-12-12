@@ -38,7 +38,7 @@ Focused on evidence-first root-cause investigation across traces, failures, and 
 
 </div>
 
-- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields — [PR #25246](https://github.com/meshery/meshery/pull/25246)
+- Fixed the design **filler stage** dropping text around `$(#ref...)` references in namespace, `dependsOn`, version and kind fields — [PR #25246](https://github.com/meshery/meshery/pull/25246) and released in v1.0.87
 </td>
 <td width="50%" valign="top">
 
